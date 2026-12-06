@@ -1,0 +1,44 @@
+{
+  "planos": [
+    {
+      "nome": "Treino A - Quadriceps",
+      "exercicios": [
+        { "nome": "Extensora", "tipo": "musculacao", "series": 4, "reps": "8-12"},
+        { "nome": "Leg Press 45º", "tipo": "musculacao", "series": 3, "reps": "10-12" },
+        { "nome": "Agachamento Sumô", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Adutora", "tipo": "musculacao", "series": 3, "reps": "12", "biset": true},
+        { "nome": "Afundo Com Apoio", "tipo": "musculacao", "series": 3, "reps": "8-10" },
+        { "nome": "Abdominal", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Panturrilha", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Bicileta", "tipo": "cardio"}
+      ]
+    },
+    {
+      "nome": "Treino B - Superior Completo",
+      "exercicios": [
+        { "nome": "Puxada Frontal", "tipo": "musculacao", "series": 3, "reps": "10" },
+        { "nome": "Remada Baixa", "tipo": "musculacao", "series": 3, "reps": "10" },
+        { "nome": "Crucifico Invertido", "tipo": "musculacao", "series": 3, "reps": "12", "biset": true },
+        { "nome": "Elevação Lateral", "tipo": "musculacao", "series": 3, "reps": "12"},
+        { "nome": "Rosca Direta", "tipo": "musculacao", "series": 3, "reps": "12", "biset": true },
+        { "nome": "Rosca Martelo", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Tríceps Polia", "tipo": "musculacao", "series": 3, "reps": "12", "biset": true },
+        { "nome": "Tríceps Testa Polia", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Abdominal", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Panturrilha", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Bicicleta", "tipo": "cardio"}
+      ]
+    },
+    {
+      "nome": "Treino C - Posterior e Glúteos",
+      "exercicios": [
+        { "nome": "Stiff", "tipo": "musculacao", "series": 3, "reps": "10-12" },
+        { "nome": "Flexora Sentada", "tipo": "musculacao", "series": 3, "reps": "10-12" },
+        { "nome": "Elevação Pélvica", "tipo": "musculacao", "series": 3, "reps": "12-15" },
+        { "nome": "Abdução", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Panturrilha", "tipo": "musculacao", "series": 3, "reps": "12" },
+        { "nome": "Bicicleta", "tipo": "cardio"}
+      ]
+    }
+  ]
+}
